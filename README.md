@@ -44,6 +44,14 @@ The **Strict Deadline** for selecting the paper to present is **Friday, November
 
 **→ [Open the paper selection website](https://script.google.com/macros/s/AKfycbzUA1mUgemYnovhe8JmwMcYL1Fe-Zpydhb358etGLdALyDf7lqHO3pWZy2cnngega7L1A/exec)**
 
+### Final Project Presentations
+
+Final project presentations take place **online via Zoom** (30 minutes per group; all times in **Paris time, CET / UTC+01:00**):
+- **Wednesday, Dec. 9th, 2026**: 10:30–16:30 (Sessions A & B)
+- **Thursday, Dec. 10th, 2026**: 09:30–16:30 (Sessions A & B)
+
+**→ [Final presentation timetable (mva-student-timetable.pdf)](https://send.tb.pro/share/a4207946-cc9a-42f2-83d3-fa845dc3bc78#JUMzJUJDaE1UJUMyJTgwJUMyJUE5JUMyJUI2JUMzJTlDJUMyJTg2JTNFNyVDMyU4RSVDMyU5MiVDMiU5QyU2MEk=)**
+
 <!--
 ## Organization
 
@@ -74,9 +82,8 @@ Courses take place at Université paris Cité (Cochin or Cordeliers sites) on We
 - Oct. 14th (**Onlinе via Zoom**): Lecture 3 (M. Ovsjanikov): 3D Deep Learning <a href="https://drive.google.com/file/d/1qCCZp9tkqwZ6WmBw16tk_DjuivttQBZU/view?usp=sharing">part 1. Multi-view and volumetric approaches.</a>, <a href="https://drive.google.com/file/d/1sfS1Bkwsa-qRKIhQdapUuvAhqE7Ym7HX/view?usp=sharing">part 2. Learning on 3D Point Clouds</a> [TD3](https://drive.google.com/file/d/16CKjZuitD4hhp7AMcgmXrP6eGo7-oPNm/view?usp=sharing), [TD3 answers](https://www.lix.polytechnique.fr/~bgong/mva_geom/Lab3_Solution.ipynb), [Quiz 3](https://forms.gle/3zGDcnsLdQJRYTjy9) [zoom recording](https://ens-paris-saclay-fr.zoom.us/rec/share/qfFfAQQXV7pd0eywwDVR5PeIiQWcJmxWT6AbehxjFMvD3rdYZT22Hx8BwkF3SLpP.4gZivxX59ed78Yaw?from=hub) 
 - Oct 21st (**In person — Cochin, Amphi Luton**): Lecture 4 (M. Ovsjanikov):  3D Deep Learning part 2. Intrinsic learning on surfaces. Geodesic Convolutional Neural Networks, Learning via Diffusion. [slides](https://drive.google.com/file/d/1wKI4lm3Vr38ETmGwJDwxiHtxOyhiS0RR/view?usp=sharing), [TD4 (Colab)](https://colab.research.google.com/drive/1WoqCGan-uSiL7yzogCKIp3rq-hMgpOjQ?usp=sharing) — required for TD4: [RNADataset.zip](https://send.tb.pro/share/d9231c2e-5a71-4215-9a99-e68a2a2139dd#JUMzJUE3JUMzJTkzJUMyJTg4WSVDMiVCOV8lQzMlQjRmJUMyJTk4JUMzJUEzJUMzJTg0JUMyJUJEJUMyJUEwJUMzJTk2RyU2MA==), [material_TD3.zip](https://send.tb.pro/share/fd1115e3-15c6-443c-901b-959f8fd402cc#VSVDMiVCQXYlQzIlQUYlQzIlODElM0NxLSVDMiU5QyU3RCUxQyVDMiVCRSVDMiU5QSVDMiU4RSU3RiVDMyU4Mg==); [zoom recording](https://ens-paris-saclay-fr.zoom.us/rec/share/nBEtcuw4llKvMQ9Q3od8EeYFDVU-mtVjQdXatimHO5tRfT1pwPa-IVleCdrcNu0g.qzBAXZHZCL5auOPg?from=hub)
 - Nov. 18th (**In person, Necker -- Amphitheater 3**, online: [visio link](https://visio.numerique.gouv.fr/css-ktcd-fom)): Lecture 5 (J. Digne): Neural fields for surface representation, generation and analysis. DeepSDF, Occupancy networks. [slides](https://perso.liris.cnrs.fr/julie.digne/cours/mva_lecture5.pdf), [Quiz 5](https://docs.google.com/forms/d/e/1FAIpQLSfgyuouCTbBGh6VkA9JBsZMSEPqc9I36rFlFn46C_uC6TNWFg/viewform?usp=header), [TD5 (Colab)](https://colab.research.google.com/drive/1JponCr-WrRhdlgFheIA83XUi-MlM_iWJ)
-- Nov. 25th (**In person, Cochin Amphitheatre Luton**): Lecture 6 (J. Digne): Generative models for shapes, Latent Shape Spaces, Novel View Synthesis [slides](https://perso.liris.cnrs.fr/julie.digne/cours/mva_lecture6.pdf), [TD6](https://github.com/jdigne/mva_geom/blob/main/TD6_2026.ipynb)
-
-- **(tentative) Dec 9th-10th: Paper reading presentations (zoom)**
+- Nov. 25th (**In person, Cochin Amphitheatre Luton**): Lecture 6 (J. Digne): Generative models for shapes, Latent Shape Spaces, Novel View Synthesis [slides](https://perso.liris.cnrs.fr/julie.digne/cours/mva_lecture6.pdf), [TD6](https://send.tb.pro/share/29c146d1-c89b-4c00-8b7e-01509a07acd5#JUMzJUFDJUMyJTkyJUMyJUJGJUMzJTkzJTE4JUMyJTk4JUMyJUIwJTA5JUMzJTkzJUMyJThDJUMyJTk0UyU3QyVDMiVBMyVDMyU5MCUyNg==)
+- Dec. 9th–10th (**Online via Zoom**): Final project presentations — [mva-student-timetable.pdf](https://send.tb.pro/share/a4207946-cc9a-42f2-83d3-fa845dc3bc78#JUMzJUJDaE1UJUMyJTgwJUMyJUE5JUMyJUI2JUMzJTlDJUMyJTg2JTNFNyVDMyU4RSVDMyU5MiVDMiU5QyU2MEk=)
 
 
 ## Registration and mailing list
